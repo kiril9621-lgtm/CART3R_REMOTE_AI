@@ -4,7 +4,7 @@ import requests
 import threading
 import time
 
-DEFAULT_SERVER = "https://YOUR-SERVICE.onrender.com"
+DEFAULT_SERVER = https://YOUR-SERVICE.onrender.com"
 
 class Client:
     def __init__(self, root):
