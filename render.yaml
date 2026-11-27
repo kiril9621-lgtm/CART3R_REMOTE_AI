@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cartr3r-remote-ai-relay
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn server:app --workers 1 --threads 4 --timeout 60
+    healthCheckPath: /health
