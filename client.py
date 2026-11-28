@@ -4,7 +4,7 @@ import requests
 import threading
 import time
 
-DEFAULT_SERVER = "https://cartr3r-remote-ai.onrender.com"
+DEFAULT_SERVER = "https://cart3r-remote-ai.onrender.com"
 
 class Client:
     def __init__(self, root):
